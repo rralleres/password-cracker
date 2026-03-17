@@ -1,0 +1,18 @@
+[package]
+name = "password-cracker"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sha2 = "0.10"
+sha1 = "0.10"
+md-5 = "0.10"
+sha3 = "0.10"
+whirlpool = "0.10"
+blake2 = "0.10"
+blake3 = "1.5"
+hex = "0.4"
+rayon = "1.8"
+clap = { version = "4.4", features = ["derive"] }
+# Use the specific RC version for ripemd
+ripemd = "0.1.1"
